@@ -1,5 +1,13 @@
 ---
+// Import site data.
 import site from '../site';
+
+// Import Styles.
+import '../styles/globals.css';
+import '../styles/app.css';
+
+// Import Components.
+import Hero from '../components/Hero.astro';
 ---
 
 <html lang="en">
@@ -35,6 +43,19 @@ import site from '../site';
 		<meta name="twitter:image" content=`${Astro.url.origin}/og.png`>
 	</head>
 	<body>
-		<h1>Hello, from home page!</h1>
+		
+		{/* --- Top Effect :: Begin --- */}
+		<div id="top-effect">
+			<div class="flickering-grid"></div>
+            <div class="falling-leaves"></div>
+		</div>
+		{/* --- Top Effect :: End --- */}
+
+		{/* --- Main :: Begin --- */}
+		<main id="parts">
+			<Hero/>
+		</main>
+		{/* --- Main :: End --- */}
+
 	</body>
 </html>
