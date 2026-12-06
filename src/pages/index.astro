@@ -1,16 +1,40 @@
 ---
+import site from '../site';
 ---
 
 <html lang="en">
 	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<link rel="icon" href="/favicon.ico" >
+		<link rel="apple-touch-icon" sizes="180x180" href="/manifest/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="/manifest/favicon-32.png">
+		<link rel="manifest" href="/manifest/site.webmanifest">
+
+		{/* ===== Site :: Intro ===== */}
+		<meta name="generator" content={Astro.generator}>
+		<title>{site.head.title}</title>
+		<meta name="description" content=`${site.head.description}`>
+		<link rel="canonical" href=`${Astro.url.origin}`>
+		<meta name="author" content=`${site.author}`>
+
+		{/* ===== OG :: Properties ===== */}
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content=`${site.author}`>
+		<meta property="og:title" content=`${site.head.title}`>
+		<meta property="og:description" content=`${site.head.description}`>
+		<meta property="og:url" content=`${Astro.url.origin}`>
+		<meta property="og:image" content=`${Astro.url.origin}/og.png`>
+
+		{/* ===== Twitter Card :: Properties ===== */}
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:site" content=`${site.head.twitter_username}`>
+		<meta name="twitter:creator" content=`${site.head.twitter_username}`>
+		<meta name="twitter:title" content=`${site.head.title}`>
+		<meta name="twitter:description" content=`${site.head.description}`>
+		<meta name="twitter:image" content=`${Astro.url.origin}/og.png`>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>Hello, from home page!</h1>
 	</body>
 </html>
