@@ -89,6 +89,7 @@ h2.section-label {
     text-transform: uppercase;
     letter-spacing: 0.16em;
     color: #737373;
+    font-weight: 500;
 }
 
 .inner-grid {
@@ -118,4 +119,85 @@ h2.section-label {
     font-size: 13px;
     font-weight: 500;
     color: #404040;
+}
+
+/* ============================================ */
+/* ============ Section :: Projects =========== */
+/* ============================================ */
+section#projects { margin-top: 3.5rem; }
+.p-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+a.p-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #fafafa;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    outline: none;
+    transition: border-color 150ms ease;
+}
+
+a.p-item:hover { border-color: #d4d4d4; }
+.p-meta {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+}
+
+img.p-logo {
+    height: 20px;
+    width: 20px;
+    border-radius: 4px;
+}
+
+span.p-name {
+    font-size: 15px;
+    font-weight: 500;
+    color: #171717;
+}
+
+svg.p-arrow-up-right {
+    margin-left: auto;
+    height: 18px;
+    color: #d4d4d4;
+    transition: color 150ms ease;
+}
+
+a.p-item:hover svg.p-arrow-up-right { color: #404040; font-weight: 300; }
+.p-desc {
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #737373;
+}
+
+/* ===== More On Github ===== */
+a.p-more {
+    display: flex;
+    align-items: center;
+    column-gap: 6px;
+    margin-top: 16px;
+    font-size: 14px;
+    color: #a3a3a3;
+    text-decoration: underline;
+    text-decoration-color: #d4d4d4;
+    text-underline-offset: 3px;
+    transition: all 150ms ease;
+}
+
+svg.p-github {
+    height: 20px;
+    width: 20px;
+    position: relative;
+    top: 1px;
+}
+
+a.p-more:hover {
+    color: #171717;
+    text-decoration-color: #171717;
 }
