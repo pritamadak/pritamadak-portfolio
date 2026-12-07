@@ -24,7 +24,7 @@
 main#parts {
     margin: 0 auto;
     max-width: 580px;
-    padding: 6.5rem 1.5rem 6rem 1.5rem;
+    padding: 8rem 1.5rem 6rem 1.5rem;
 }
 
 /* ======================================== */
@@ -57,6 +57,8 @@ svg.wavy-check {
     color: #2177b7;
     height: 18px;
     width: 18px;
+    position: relative;
+    top: 1px;
 }
 
 .profile .meta .short-desc {
@@ -64,6 +66,7 @@ svg.wavy-check {
     color: #737373;
 }
 
+.profile .meta .short-desc a:hover { color: #171717; }
 .profile .meta .short-desc a {
     display: inline-flex;
     column-gap: 4px;
@@ -72,4 +75,5 @@ svg.wavy-check {
     font-weight: 500;
     text-decoration: underline;
     cursor: pointer;
+    transition: color 0.05s ease-in-out;
 }
