@@ -53,7 +53,7 @@ main#parts {
     line-height: 26px;
 }
 
-svg.wavy-check {
+svg.icon-wavy-check {
     color: #2177b7;
     height: 18px;
     width: 18px;
@@ -66,14 +66,15 @@ svg.wavy-check {
     color: #737373;
 }
 
-.profile .meta .short-desc a:hover { color: #171717; }
-.profile .meta .short-desc a {
+.profile .meta .short-desc p {
     display: inline-flex;
-    column-gap: 4px;
-    padding-left: 4px;
     color: var(--primary-color);
     font-weight: 500;
-    text-decoration: underline;
-    cursor: pointer;
-    transition: color 0.05s ease-in-out;
+}
+
+/* ===== Long Description ===== */
+p.long-desc {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #262626;
 }
